@@ -1,3 +1,4 @@
+```
 ### Functional impact
 *Does the bug result in any actual functional issue, if so, what?*  
 
@@ -18,3 +19,4 @@ e.g. Authentication lapsed after X hours and threw this exception from GetThings
 
 ### Other information
 *Optional, details of the root cause if known*
+```
